@@ -1,0 +1,5 @@
+{
+  "name": "Students Borrowing Portal",
+  "description": "A portal for students to confirm and sign for the receipt of their Chromebooks. The app displays a list of students, their device status, and allows for digital signatures to confirm receipt.",
+  "requestFramePermissions": []
+}
